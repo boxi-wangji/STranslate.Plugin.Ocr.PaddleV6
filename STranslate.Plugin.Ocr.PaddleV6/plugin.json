@@ -1,0 +1,10 @@
+﻿{
+  "PluginID": "26b37788a09c4999a296255eb0c95129",
+  "Name": "PaddleOCR V6",
+  "Description": "PaddleOCR V6 plugin for stranslate",
+  "Author": "boxi-wangji",
+  "Version": "1.0.6",
+  "Website": "https://github.com/boxi-wangji/STranslate.Plugin.Ocr.PaddleV6",
+  "ExecuteFileName": "STranslate.Plugin.Ocr.PaddleV6.dll",
+  "IconPath": "icon.png"
+}

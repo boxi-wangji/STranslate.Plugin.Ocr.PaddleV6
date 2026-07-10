@@ -1,0 +1,18 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_ModelsDirectory">Model Directory</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_ModelsDirectory_Description">The storage location for downloaded OCR models.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_ModelsDirectory_Button">Select</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_ModelSize">Model Size</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_ModelSize_Description">Select model size, larger models have higher accuracy but slower speed</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_Models">Online Models</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_Models_Tip">Models will be automatically downloaded during first execution. Please wait patiently.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_Info">Introduction</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_Info_Text">This project is based on PaddleOCR V6 with OpenVINO Runtime, supporting Tiny/Small/Medium model sizes</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_Link_Source">Plugin Project Source</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Ocr_PaddleV6_Link_Other">Upstream Project Source</sys:String>
+
+</ResourceDictionary>
