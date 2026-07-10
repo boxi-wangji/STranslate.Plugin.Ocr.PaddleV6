@@ -5,7 +5,7 @@
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
         <EnableWindowsTargeting>true</EnableWindowsTargeting>
-        <RepositoryUrl>https://github.com/STranslate/STranslate.Plugin.Ocr.Paddle</RepositoryUrl>
+        <RepositoryUrl>https://github.com/boxi-wangji/STranslate.Plugin.Ocr.PaddleV6</RepositoryUrl>
         <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
         <AssemblyName>STranslate.Plugin.Ocr.PaddleV6</AssemblyName>
 
@@ -61,7 +61,8 @@
         <PackageReference Include="Sdcb.OpenVINO" Version="0.8.1" />
         <PackageReference Include="Sdcb.OpenVINO.PaddleOCR.Models.Online" Version="0.8.1" />
         <PackageReference Include="Sdcb.OpenVINO.runtime.win-x64" Version="2025.2.0.1" />
-        <PackageReference Include="STranslate.Plugin" Version="1.0.4" />
+        <PackageReference Include="SharpCompress" Version="1.0.0" />
+        <PackageReference Include="STranslate.Plugin" Version="1.0.13" />
     </ItemGroup>
 
     <Target Name="CleanExtraDlls" AfterTargets="Build">

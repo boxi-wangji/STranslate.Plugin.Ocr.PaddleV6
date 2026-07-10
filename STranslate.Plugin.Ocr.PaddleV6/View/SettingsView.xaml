@@ -68,9 +68,9 @@
             <ui:SettingsCard.HeaderIcon>
                 <ui:FontIcon Icon="{x:Static ui:FluentSystemIcons.PersonSupport_20_Regular}" />
             </ui:SettingsCard.HeaderIcon>
-            <ui:HyperlinkButton NavigateUri="https://github.com/STranslate/STranslate.Plugin.Ocr.Paddle">
+            <ui:HyperlinkButton NavigateUri="https://github.com/boxi-wangji/STranslate.Plugin.Ocr.PaddleV6">
                 <Grid>
-                    <TextBlock Text="github.com/STranslate/STranslate.Plugin.Ocr.Paddle" TextWrapping="Wrap" />
+                    <TextBlock Text="github.com/boxi-wangji/STranslate.Plugin.Ocr.PaddleV6" TextWrapping="Wrap" />
                 </Grid>
             </ui:HyperlinkButton>
         </ui:SettingsCard>

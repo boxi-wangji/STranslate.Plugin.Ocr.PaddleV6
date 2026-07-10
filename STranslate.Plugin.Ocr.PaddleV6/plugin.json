@@ -3,7 +3,7 @@
   "Name": "PaddleOCR V6",
   "Description": "PaddleOCR V6 plugin for stranslate",
   "Author": "boxi-wangji",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "Website": "https://github.com/boxi-wangji/STranslate.Plugin.Ocr.PaddleV6",
   "ExecuteFileName": "STranslate.Plugin.Ocr.PaddleV6.dll",
   "IconPath": "icon.png"
